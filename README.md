@@ -29,7 +29,7 @@ This configuration uses the published int8-weight ONNX model for encoding. The r
 
 Each row compares cosine similarity with a full scan over the official test collection. The evaluator uses linear relevance gains in nDCG, a relevance grade above zero for recall and MRR, and macro averages over queries with positive judgments. Search latency covers dot products and full sorting. It excludes model inference, PCA projection, and file I/O. Raw vector MiB excludes IDs, PCA parameters, and library overhead.
 
-The paired charts and recording guide summarize the measured run. The ranking metrics should be reproducible to normal floating-point tolerance, subject to tiny ranking differences near numerical ties. CPU timing depends on your machine and current load. Use a separate output folder to preserve the original CSVs.
+The paired charts summarize the measured run. The ranking metrics should be reproducible to normal floating-point tolerance, subject to tiny ranking differences near numerical ties. CPU timing depends on your machine and current load. Use a separate output folder to preserve the original CSVs.
 
 Dataset source: https://github.com/beir-cellar/beir
 
